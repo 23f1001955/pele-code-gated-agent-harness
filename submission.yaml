@@ -1,0 +1,8 @@
+name: pele-code-gated-agent-harness
+version: 1.0.0
+license: MIT
+model_api: google-cloud/gemini-4-neon
+install: pip install -r requirements.txt
+serve: python serve.py
+max_steps: 40
+verification_mode: strict_hard_gate
